@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Tela de Login</title>
+</head>
+<body>
+  <main class="container">
+    <!-- Logo -->
+          <img class="logo"
+        src="https://firsttrademarketing.com.br/first2023/wp-content/uploads/2022/05/Vector-Smart-Object-copy-11.png"
+        alt="First Trade Marketing">
+    <!-- Formulário -->
+    <form id="loginForm">
+      <h1>Portal do Cliente</h1>
+
+      <!-- Campo senha -->
+      <div class="input-box">
+        <input id="chave" placeholder="Chave de acesso" type="password" required>
+        <img class="icon" src="https://img.icons8.com/ios-glyphs/30/lock.png" alt="lock-icon"/>
+      </div>
+
+      <!-- Mensagem de erro -->
+      <p id="mensagem" class="mensagem"></p>
+
+      <!-- Botão entrar -->
+      <button type="submit">Entrar</button>
+    </form>
+  </main>
+
+  <script>
+    const chaveCorreta = "FIRST.GPCAMIL"; // 🔑 Defina a sua chave aqui
+
+    const form = document.getElementById("loginForm");
+    const mensagem = document.getElementById("mensagem");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // Impede o envio do formulário
+
+      const chaveUsuario = document.getElementById("chave").value;
+
+      if (chaveUsuario === chaveCorreta) {
+        mensagem.textContent = "Acesso liberado!";
+        mensagem.style.color = "green";
+
+        // Redireciona para outra página (mude o nome do arquivo se quiser)
+        setTimeout(() => {
+          window.location.href = "dashboard.html";
+        }, 1000);
+      } else {
+        mensagem.textContent = "Chave incorreta! Tente novamente.";
+        mensagem.style.color = "red";
+      }
+    });
+  </script>
+</body>

@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #000000, #3f3f3f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container principal */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Logo */
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+/* Formulário */
+form {
+  background: #8b0000; /* Vermelho institucional */
+  padding: 40px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  color: #fff;
+  transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+form:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.7);
+}
+
+/* Título */
+form h1 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* Caixa dos inputs */
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 14px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.input-box input:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Ícones dentro dos inputs */
+.input-box img {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Esqueci minha senha */
+.forgot {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #00d4ff;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+.forgot:hover {
+  color: #00ffff;
+}
+
+/* Botão principal */
+form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #fff;
+  color: #000;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+form button:hover {
+  background-color: #00ffff;
+  color: #000;
+  transform: scale(1.03);
+}
+
+/* Link de cadastro */
+.register {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.register a {
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.register a:hover {
+  color: #00ffff;
+}
+
+/* Responsividade */
+@media (max-width: 400px) {
+  form {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .logo {
+    width: 150px;
+  }
+}
